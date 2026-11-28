@@ -38,6 +38,8 @@ SENSORS = {
     "alk" : {"icon" : "mdi:test-tube", "measurement": "dKh"},
     "ca" : {"icon" : "mdi:test-tube", "measurement": "ppm"},
     "mg" : {"icon" : "mdi:test-tube", "measurement": "ppm"}, 
+    "no3": {"icon": "mdi:test-tube", "measurement": "ppm"},
+    "po4": {"icon": "mdi:test-tube", "measurement": "ppm"},
     "dos" : {"icon" : "mdi:pump", "measurement": "ml"},
     "iotaPump|Sicce|Syncra": {"icon" : "mdi:pump", "measurement": "%"},
     "variable" : {"icon" : "mdi:cog-outline"},
