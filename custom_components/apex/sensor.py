@@ -176,7 +176,7 @@ class ApexSensor(ApexEntity, SensorEntity):
         if "iconf" in self.coordinator.data["config"]:
             for value in self.coordinator.data["config"]["iconf"]:
                 if value["did"] == self.sensor["did"]:
-                    if "range" in value["extra"]:
+                    if "range" in (value.get("extra") or {}):
                         if value["extra"]["range"] in MEASUREMENTS:
                             return MEASUREMENTS[value["extra"]["range"]]
         if self.sensor["type"] in SENSORS:
